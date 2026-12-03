@@ -1,0 +1,510 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Impact Partnerships · Companies, NGOs, festivals and causes · Sild Partners</title>
+<meta name="description" content="Impact Partnerships connect companies, NGOs, festivals and events in Estonia and the Baltics around a cause that fits them all. Sild Partners finds and vets the partners, designs the partnership and makes it happen.">
+<link rel="canonical" href="https://sildpartners.com/impact-partnerships/">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#14213D">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Sild Partners">
+<meta property="og:url" content="https://sildpartners.com/impact-partnerships/">
+<meta property="og:title" content="Impact Partnerships · Sild Partners">
+<meta property="og:description" content="Impact Partnerships connect companies, NGOs, festivals and events in Estonia and the Baltics around a cause that fits them all. Sild Partners finds and vets the partners, designs the partnership and makes it happen.">
+<meta property="og:image" content="https://sildpartners.com/assets/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Sild Partners: Making good things happen.">
+<meta property="og:locale" content="en_GB">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Service",
+  "name": "Impact Partnerships",
+  "serviceType": "Corporate and community impact partnerships",
+  "url": "https://sildpartners.com/impact-partnerships/",
+  "description": "Impact Partnerships connect companies, NGOs, festivals and events in Estonia and the Baltics around a cause that fits them all. Sild Partners finds and vets the partners, designs the partnership and makes it happen.",
+  "provider": {
+    "@type": "ProfessionalService",
+    "name": "Sild Partners",
+    "url": "https://sildpartners.com/"
+  },
+  "areaServed": [
+    {
+      "@type": "Country",
+      "name": "Estonia"
+    },
+    {
+      "@type": "Country",
+      "name": "Latvia"
+    },
+    {
+      "@type": "Country",
+      "name": "Lithuania"
+    }
+  ],
+  "audience": {
+    "@type": "BusinessAudience",
+    "audienceType": "Companies, NGOs, festivals and event organisers"
+  },
+  "hasOfferCatalog": {
+    "@type": "OfferCatalog",
+    "name": "Impact Partnerships",
+    "itemListElement": [
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "The Impact Add-on",
+          "url": "https://sildpartners.com/impact-add-on/"
+        }
+      }
+    ]
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Who are Impact Partnerships for?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Companies that want to support a cause that fits their brand and people, NGOs looking for a corporate partner, and festivals and events that want to offer sponsors something more meaningful."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do you find the right partner?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "We start from what each side has and needs, research and vet the options, and bring you a short list. You choose; we make the introductions."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do you handle donations?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. Money for a cause always goes directly from the company or sponsor to the organisation. Sild never handles charitable donations."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do you guarantee sponsors or partners?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No one honestly can. We guarantee the work: a researched list you approve, personal outreach to decision-makers, follow-ups and every interested contact passed on to you."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What does it cost?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Every partnership gets its own offer, agreed upfront. We'll walk you through it on a short call."
+      }
+    }
+  ]
+}
+</script>
+<style>
+/* Layout: follows Maria's portfolio structure in Baltic navy + gold. Light cool world, oversized tight headings, stat cards, dark statement band, lilac contact card. Single light theme by choice. */
+:root {
+  --gold: #DCB45A;
+  --gold-soft: #F2E2B4;
+  --navy-light: #E6EBF3;
+  --blue: #1F3A68;
+  --navy: #14213D;
+  --grey: #56607A;
+  --background: #F7F8FA;
+  --white: #FFFFFF;
+  --border: #DFE3EA;
+  --on-dark: #C9D1E0;
+  --font: Arial, Helvetica, sans-serif;
+  --gutter-l: max(16px, 7vw, env(safe-area-inset-left, 0px));
+  --gutter-r: max(16px, 7vw, env(safe-area-inset-right, 0px));
+  color-scheme: light;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+body { font-family: var(--font); color: var(--navy); background: var(--background); line-height: 1.6; }
+a:focus-visible, button:focus-visible { outline: 2px solid var(--blue); outline-offset: 3px; border-radius: 6px; }
+
+/* NAV */
+body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-area-inset-top, 0px); z-index: 101; background: var(--background); }
+nav {
+  position: sticky; top: env(safe-area-inset-top, 0px); z-index: 100;
+  display: flex; justify-content: space-between; align-items: center; gap: 16px;
+  padding-block: 18px; padding-left: var(--gutter-l); padding-right: var(--gutter-r);
+  background: rgba(247,248,250,0.92); backdrop-filter: blur(12px);
+  border-bottom: 1px solid rgba(223,227,234,0.7);
+}
+.logo { display: flex; align-items: center; gap: 10px; font-weight: 700; font-size: 18px; color: var(--navy); text-decoration: none; }
+.logo svg { width: 30px; height: 16px; flex: none; color: var(--blue); }
+.nav-right { display: flex; align-items: center; gap: 28px; }
+nav ul { list-style: none; display: flex; gap: 28px; }
+nav ul a { text-decoration: none; color: var(--navy); font-size: 14px; }
+nav ul a:hover { color: var(--blue); }
+
+/* HERO */
+.hero {
+  position: relative; overflow: hidden;
+  padding-block: 90px 90px; padding-left: var(--gutter-l); padding-right: var(--gutter-r);
+  background:
+    radial-gradient(circle at 85% 25%, rgba(31,58,104,0.10), transparent 28%),
+    radial-gradient(circle at 70% 80%, rgba(230,235,243,0.9), transparent 25%),
+    var(--background);
+}
+.hero-content { max-width: 1200px; position: relative; z-index: 2; }
+.eyebrow, .section-label { color: var(--blue); text-transform: uppercase; letter-spacing: 3px; font-size: 12px; font-weight: 700; }
+.eyebrow { margin-bottom: 25px; }
+h1 { font-size: clamp(52px, 9vw, 120px); line-height: .9; letter-spacing: -0.055em; margin-bottom: 40px; text-wrap: balance; }
+.highlight { position: relative; z-index: 1; white-space: nowrap; }
+.highlight::after {
+  content: ""; position: absolute; left: -7px; right: -7px; bottom: 6px; height: 25%;
+  background: var(--gold); z-index: -1; border-radius: 8px; transform: rotate(-1deg);
+}
+.tagline { font-size: clamp(24px, 3.4vw, 42px); line-height: 1.15; letter-spacing: -0.03em; max-width: 900px; margin-bottom: 22px; text-wrap: balance; }
+.intro { max-width: 680px; font-size: 19px; color: var(--grey); }
+.hero-shape { position: absolute; right: -150px; top: 10%; width: 560px; height: 560px; border-radius: 50%; background: var(--navy-light); opacity: .85; }
+.hero-shape::before { content: ""; position: absolute; width: 220px; height: 220px; border-radius: 50%; background: rgba(31,58,104,.10); left: 70px; bottom: 45px; }
+.hero-ctas { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 30px; }
+.pill-btn {
+  display: inline-flex; align-items: center; gap: 10px;
+  background: var(--navy); color: var(--white); text-decoration: none;
+  padding: 15px 24px; border-radius: 100px; font-size: 14px; font-weight: 700; transition: transform .2s;
+}
+.pill-btn.ghost { background: transparent; color: var(--navy); border: 1px solid var(--navy); }
+.pill-btn:hover { transform: translateY(-2px); }
+
+.stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 15px; margin-top: 55px; }
+.stat { background: rgba(255,255,255,.72); border: 1px solid rgba(223,227,234,.9); border-radius: 18px; padding: 23px; backdrop-filter: blur(8px); min-width: 0; }
+.stat-number { font-size: clamp(30px, 3.4vw, 44px); font-weight: 700; line-height: 1; letter-spacing: -0.04em; margin-bottom: 9px; font-variant-numeric: tabular-nums; }
+.stat-label { color: var(--grey); font-size: 13px; line-height: 1.35; }
+
+/* GENERAL */
+section { padding-block: 110px; padding-left: var(--gutter-l); padding-right: var(--gutter-r); border-top: 1px solid var(--border); }
+.section-label { margin-bottom: 25px; }
+h2 { font-size: clamp(40px, 6.5vw, 80px); line-height: .95; letter-spacing: -0.055em; margin-bottom: 50px; text-wrap: balance; max-width: 1000px; }
+h3 { letter-spacing: -0.02em; text-wrap: balance; }
+
+/* SERVICES */
+.services { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; max-width: 1200px; }
+.service { background: var(--white); border: 1px solid var(--border); border-radius: 24px; padding: 36px; display: grid; gap: 14px; align-content: start; min-width: 0; }
+.service .tag { justify-self: start; background: var(--navy-light); color: var(--blue); padding: 7px 13px; border-radius: 100px; font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 1.5px; }
+.service h3 { font-size: clamp(24px, 2.4vw, 30px); line-height: 1.1; }
+.service p { color: var(--grey); font-size: 17px; }
+.services-pair { grid-template-columns: repeat(2, 1fr); max-width: 800px; }
+.service-meta { display: grid; gap: 4px; margin-top: 4px; padding-top: 14px; border-top: 1px solid var(--border); font-size: 15px; color: var(--grey); }
+.service-meta strong { color: var(--navy); }
+.faq { display: grid; gap: 12px; max-width: 900px; }
+.faq details { background: var(--white); border: 1px solid var(--border); border-radius: 18px; padding: 22px 26px; }
+.faq summary { cursor: pointer; font-weight: 700; font-size: 19px; list-style: none; display: flex; justify-content: space-between; gap: 16px; }
+.faq summary::-webkit-details-marker { display: none; }
+.faq summary::after { content: "+"; color: var(--gold); font-size: 24px; line-height: 1; }
+.faq details[open] summary::after { content: "–"; }
+.faq details p { margin-top: 12px; color: var(--grey); font-size: 17px; }
+.services-sub { font-size: clamp(22px, 2.4vw, 28px); margin: 60px 0 25px; }
+.services + .services { margin-top: 20px; }
+
+/* CASE */
+.case { max-width: 1050px; }
+.case-lead { font-size: clamp(26px, 3.4vw, 42px); line-height: 1.15; letter-spacing: -0.03em; max-width: 900px; margin-bottom: 40px; }
+.funnel { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin-bottom: 35px; }
+.funnel-step { background: var(--navy-light); color: var(--blue); padding: 12px 18px; border-radius: 100px; font-size: 15px; font-weight: 700; }
+.funnel-step b { color: var(--navy); }
+.funnel-step.first { background: transparent; border: 1px solid var(--border); color: var(--grey); font-weight: 400; }
+.funnel-step.last { background: var(--gold); color: var(--navy); }
+.arrow { color: var(--blue); font-size: 18px; }
+.case p { color: var(--grey); font-size: 18px; max-width: 850px; margin-bottom: 15px; }
+.case-quote { margin-top: 35px; padding-left: 24px; border-left: 3px solid var(--gold); }
+.case .case-quote p { color: var(--navy); font-size: clamp(22px, 2.6vw, 30px); line-height: 1.2; letter-spacing: -0.02em; margin-bottom: 8px; }
+.case-quote-by { color: var(--grey); font-size: 15px; }
+
+/* STEPS */
+.steps { list-style: none; max-width: 1050px; }
+.steps li { display: grid; grid-template-columns: 70px 1fr; gap: 20px; padding: 32px 0; border-top: 1px solid var(--border); }
+.steps li:last-child { border-bottom: 1px solid var(--border); }
+.steps .n { font-size: 14px; font-weight: 700; color: var(--blue); letter-spacing: 1px; padding-top: 8px; }
+.steps li > div { min-width: 0; }
+.steps h3 { font-size: clamp(24px, 3vw, 34px); margin-bottom: 8px; }
+.steps p { color: var(--grey); font-size: 18px; max-width: 760px; }
+.pricing { margin-top: 35px; display: inline-block; background: var(--navy-light); padding: 18px 25px; border-radius: 14px; font-size: 18px; max-width: 100%; }
+.pricing strong { color: var(--blue); }
+
+/* ABOUT */
+.team { display: grid; gap: 70px; max-width: 1050px; }
+.person { display: grid; align-content: start; padding-top: 45px; border-top: 1px solid var(--border); min-width: 0; }
+.person-name { font-size: clamp(36px, 5vw, 60px); line-height: 1; letter-spacing: -0.05em; margin-bottom: 14px; }
+.person-role { color: var(--blue); text-transform: uppercase; letter-spacing: 2px; font-size: 12px; font-weight: 700; margin-bottom: 25px; }
+.person .about-highlight { font-size: clamp(22px, 2.8vw, 34px); margin-bottom: 10px; }
+.about-highlight { font-size: clamp(26px, 3.6vw, 44px); line-height: 1.15; max-width: 950px; margin-bottom: 35px; letter-spacing: -0.03em; }
+.about p { color: var(--grey); font-size: 18px; max-width: 850px; margin-bottom: 15px; }
+.career { display: flex; align-items: center; flex-wrap: wrap; gap: 10px; margin: 30px 0 35px; }
+.career-step { background: var(--navy-light); color: var(--blue); padding: 12px 18px; border-radius: 100px; font-size: 14px; font-weight: 700; }
+.career-step.first { background: transparent; border: 1px solid var(--border); color: var(--grey); font-weight: 400; }
+.career-step.current { background: var(--gold); color: var(--navy); }
+.project-heading { margin: 45px 0 15px; font-size: 14px; color: var(--blue); text-transform: uppercase; letter-spacing: 2px; font-weight: 700; }
+.project-list { display: grid; grid-template-columns: repeat(2, 1fr); gap: 0 25px; max-width: 900px; }
+.project-list div { padding: 15px 0; border-bottom: 1px solid var(--border); font-size: 16px; min-width: 0; }
+.project-list span { color: var(--grey); }
+.text-link { color: var(--blue); font-weight: 700; }
+
+/* TESTIMONIALS */
+.testimonials { display: grid; gap: 25px; max-width: 1100px; }
+.testimonial { background: var(--white); border: 1px solid var(--border); border-radius: 24px; padding: 42px; }
+.testimonial-label { color: var(--blue); text-transform: uppercase; letter-spacing: 2px; font-size: 11px; font-weight: 700; margin-bottom: 20px; }
+.testimonial-quote { font-size: clamp(21px, 2.4vw, 30px); line-height: 1.22; letter-spacing: -0.02em; margin-bottom: 30px; }
+.testimonial-quote::before { content: "“"; color: var(--gold); font-size: 1.4em; vertical-align: -0.15em; margin-right: 5px; }
+.testimonial-person { border-top: 1px solid var(--border); padding-top: 20px; }
+.testimonial-person strong { display: block; font-size: 17px; margin-bottom: 4px; }
+.testimonial-person span { color: var(--grey); font-size: 14px; }
+
+/* STATEMENT */
+.statement { background: var(--navy); color: var(--white); border-top: none; }
+.statement .section-label { color: var(--gold); }
+.statement-quote { font-size: clamp(32px, 5vw, 62px); line-height: 1.04; letter-spacing: -0.04em; max-width: 1000px; text-wrap: balance; }
+.statement-quote span { color: var(--gold); }
+.statement p { margin-top: 35px; font-size: 19px; color: var(--on-dark); max-width: 760px; }
+
+/* CONTACT */
+.cta-wrap { padding-block: 90px 0; padding-left: var(--gutter-l); padding-right: var(--gutter-r); }
+.cta { background: var(--gold-soft); border-radius: 30px; padding: 90px 8%; }
+.cta p { font-size: 20px; max-width: 650px; margin-bottom: 35px; }
+.buttons { display: flex; flex-wrap: wrap; gap: 15px; }
+.contact-plain { margin-top: 25px; font-size: 15px; }
+
+footer { display: flex; flex-wrap: wrap; gap: 10px 30px; justify-content: space-between; padding-block: 50px; padding-left: var(--gutter-l); padding-right: var(--gutter-r); color: var(--grey); font-size: 14px; }
+footer a { color: inherit; text-decoration: underline; text-underline-offset: 2px; }
+
+@media (max-width: 1100px) {
+  .services { grid-template-columns: 1fr 1fr; }
+}
+@media (max-width: 800px) {
+  nav ul { display: none; }
+  .hero { padding-block: 60px 70px; }
+  .hero-shape { width: 300px; height: 300px; right: -160px; top: 8%; }
+  .hero-shape::before { width: 120px; height: 120px; left: 40px; bottom: 30px; }
+  .stats { grid-template-columns: 1fr 1fr; }
+  section { padding-block: 80px; }
+  .services, .project-list { grid-template-columns: 1fr; }
+  .service, .testimonial { padding: 30px 26px; }
+  .steps li { grid-template-columns: 1fr; gap: 6px; }
+  .cta { padding: 60px 8%; }
+}
+@media (max-width: 480px) {
+  .stat { padding: 18px; }
+  .highlight { white-space: normal; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .pill-btn { transition: none; }
+}
+
+.service-meta { display: grid; gap: 4px; margin-top: 4px; padding-top: 14px; border-top: 1px solid var(--border); font-size: 15px; color: var(--grey); }
+.service-meta strong { color: var(--navy); }
+.service .more { font-weight: 700; color: var(--blue); text-decoration: none; }
+.service.flagship { border: 2px solid var(--gold); }
+.faq { display: grid; gap: 12px; max-width: 900px; }
+.faq details { background: var(--white); border: 1px solid var(--border); border-radius: 18px; padding: 22px 26px; }
+.faq summary { cursor: pointer; font-weight: 700; font-size: 19px; list-style: none; display: flex; justify-content: space-between; gap: 16px; }
+.faq summary::-webkit-details-marker { display: none; }
+.faq summary::after { content: "+"; color: var(--gold); font-size: 24px; line-height: 1; }
+.faq details[open] summary::after { content: "–"; }
+.faq details p { margin-top: 12px; color: var(--grey); font-size: 17px; }
+.case-quote { margin-top: 10px; padding-left: 18px; border-left: 3px solid var(--gold); }
+.case-quote p { color: var(--navy) !important; font-size: 19px !important; }
+.case-quote-by { color: var(--grey); font-size: 14px; }
+.ideas-note { margin-top: 28px; color: var(--grey); font-size: 17px; max-width: 760px; }
+.ideas { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 12px; list-style: none; max-width: 1050px; }
+.ideas li { background: var(--white); border: 1px solid var(--border); border-radius: 16px; padding: 18px 22px; font-size: 17px; }
+.lead-p { font-size: 19px; color: var(--grey); max-width: 760px; margin-bottom: 16px; }
+
+.connect { max-width: 1100px; margin: 10px 0 0; }
+.connect svg { width: 100%; height: auto; display: block; }
+.levels { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; max-width: 1100px; }
+.level { background: var(--white); border: 1px solid var(--border); border-radius: 24px; padding: 34px 30px; display: flex; flex-direction: column; }
+.level.lead { border: 2px solid var(--gold); box-shadow: 0 18px 40px rgba(20,33,61,.08); }
+.level .badge { align-self: flex-start; background: var(--navy-light); color: var(--blue); font-size: 11px; font-weight: 700; letter-spacing: 1.5px; text-transform: uppercase; border-radius: 999px; padding: 7px 12px; margin-bottom: 18px; }
+.level.lead .badge { background: var(--gold); color: var(--navy); }
+.level h3 { font-size: 26px; letter-spacing: -0.02em; margin-bottom: 8px; }
+.level .sub { color: var(--grey); margin-bottom: 20px; }
+.level ul { list-style: none; padding: 0; margin: 0; border-top: 1px solid var(--border); }
+.level li { padding: 11px 0 11px 26px; border-bottom: 1px solid var(--border); position: relative; font-size: 16px; }
+.level li::before { content: ""; position: absolute; left: 0; top: 18px; width: 12px; height: 2px; background: var(--gold); }
+.levels-note { margin-top: 26px; color: var(--grey); max-width: 760px; font-size: 17px; }
+.split { max-width: 1100px; }
+.split-bar { display: flex; height: 76px; border-radius: 18px; overflow: hidden; margin: 10px 0 22px; }
+.split-bar div { display: flex; align-items: center; padding: 0 24px; font-weight: 700; font-size: 18px; }
+.split-bar .charity { flex: 1; background: var(--gold); color: var(--navy); }
+.split-bar .rest { flex: 1; background: var(--navy); color: var(--white); }
+.split-legend { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; }
+.split-legend h3 { font-size: 21px; margin-bottom: 6px; }
+.split-legend p { color: var(--grey); }
+@media (max-width: 900px) { .levels { grid-template-columns: 1fr; } .split-legend { grid-template-columns: 1fr; } .split-bar div { font-size: 15px; padding: 0 14px; } }
+
+.product-feature { display: grid; grid-template-columns: 1.2fr 1fr; gap: 30px; align-items: center; background: var(--navy); color: var(--white); border-radius: 28px; padding: 46px; max-width: 1100px; }
+.product-feature .badge { display: inline-block; background: var(--gold); color: var(--navy); font-size: 11px; font-weight: 700; letter-spacing: 1.5px; text-transform: uppercase; border-radius: 999px; padding: 7px 12px; margin-bottom: 18px; }
+.product-feature h3 { font-size: clamp(28px, 3.4vw, 42px); letter-spacing: -0.03em; margin-bottom: 14px; }
+.product-feature p { color: var(--on-dark); font-size: 18px; margin-bottom: 24px; }
+.product-feature ul { list-style: none; padding: 0; margin: 0; }
+.product-feature li { padding: 12px 0 12px 26px; border-bottom: 1px solid rgba(255,255,255,.14); position: relative; color: var(--white); }
+.product-feature li::before { content: ""; position: absolute; left: 0; top: 22px; width: 12px; height: 2px; background: var(--gold); }
+.product-feature .pill-btn { background: var(--gold); color: var(--navy); border-color: var(--gold); }
+#examples .services { grid-template-columns: repeat(2, 1fr); }
+@media (max-width: 900px) { #examples .services { grid-template-columns: 1fr; } .product-feature { grid-template-columns: 1fr; padding: 32px 26px; } }
+</style>
+</head>
+<body>
+
+<nav>
+  <a class="logo" href="/" aria-label="Sild Partners">
+    <svg viewBox="0 0 34 18" aria-hidden="true"><path d="M1 4 H33" stroke="currentColor" stroke-width="2.4"/><path d="M3 17.5 Q17 -9 31 17.5" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M9.5 4 V17.5 M24.5 4 V17.5" stroke="currentColor" stroke-width="1.2" opacity=".55"/></svg>
+    Sild Partners
+  </a>
+  <div class="nav-right">
+    <ul>
+      <li><a href="/#services">What we do</a></li>
+      <li><a href="/#work">Our work</a></li>
+      <li><a href="/#about">About</a></li>
+      <li><a href="/#contact">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="hero-content">
+    <div class="eyebrow">Impact Partnerships · Companies, NGOs &amp; events</div>
+    <h1>The right partners, for a cause that <span class="highlight">fits.</span></h1>
+    <div class="tagline">A company has resources. An NGO has a need. An event has an audience. We see how they fit together, and make it happen.</div>
+    <p class="intro">Impact Partnerships connect companies, NGOs, festivals and events in Estonia and the Baltics around a cause they all care about. We find and vet the partners, design what each side gives and gets, make the introductions and help deliver it, so the partnership means something to the people involved and isn't just a logo on a poster.</p>
+    <div class="hero-ctas">
+      <a class="pill-btn" href="#contact">Talk about a partnership →</a>
+      <a class="pill-btn ghost" href="#examples">What it looks like</a>
+    </div>
+  </div>
+  <div class="hero-shape" aria-hidden="true"></div>
+</header>
+
+<section id="examples">
+  <div class="section-label">01 — What it looks like</div>
+  <h2>Four ways<br>to start.</h2>
+  <div class="services">
+    <div class="service"><span class="tag">Companies</span><h3>Support a cause that fits</h3><p>You want to support youth sports, nature or your local community, but don't know where to start. We find the right organisation and design how you show up together, including your people.</p></div>
+    <div class="service"><span class="tag">NGOs</span><h3>Find a corporate partner</h3><p>You have a real need and a good story, but no time to find a company that cares about the same thing. We find and approach the companies that fit.</p></div>
+    <div class="service"><span class="tag">Festivals & events</span><h3>Give sponsors more</h3><p>Your sponsors want more than a logo. We design an impact side they can stand behind, and help you find partners and sponsors for it.</p></div>
+    <div class="service"><span class="tag">Companies & causes</span><h3>Build a project around a cause</h3><p>A partnership can become something bigger: a programme, a campaign or an annual project. We take it from idea to plan.</p></div>
+  </div>
+</section>
+
+<section id="add-on">
+  <div class="section-label">02 — For festivals and events</div>
+  <h2>A ready-made<br>product.</h2>
+  <div class="product-feature">
+    <div>
+      <span class="badge">Product</span>
+      <h3>The Impact Add-on</h3>
+      <p>Turn your existing sponsorship programme into extra sponsor revenue and real local impact. Half of every contribution goes directly to a local charity you choose.</p>
+      <a class="pill-btn" href="/impact-add-on/">Explore the Impact Add-on →</a>
+    </div>
+    <ul>
+      <li>Sits on top of your existing sponsor packages</li>
+      <li>Three levels: Impact Lead, Partner and Supporter</li>
+      <li>An impact moment on stage and an activity with the charity</li>
+      <li>Impact report and content for your sponsors</li>
+      <li>Sild never handles donations</li>
+    </ul>
+  </div>
+</section>
+
+<section id="how">
+  <div class="section-label">03 — How it works</div>
+  <h2>From first idea<br>to real partners.</h2>
+  <ol class="steps">
+    <li><span class="n">01</span><div><h3>Understand both sides</h3><p>What you have, what you need and what you want people to feel. A 30-minute call is enough to start.</p></div></li>
+    <li><span class="n">02</span><div><h3>Find and vet partners</h3><p>We research the organisations, companies or events that fit, and bring you a short list.</p></div></li>
+    <li><span class="n">03</span><div><h3>Design the partnership</h3><p>What each side gives and gets, how people take part and how it's communicated.</p></div></li>
+    <li><span class="n">04</span><div><h3>Make the introductions</h3><p>We approach the decision-makers, set up the meetings and help get everyone to yes.</p></div></li>
+    <li><span class="n">05</span><div><h3>Make it happen</h3><p>We coordinate delivery and help you show what the partnership achieved.</p></div></li>
+  </ol>
+  <div class="pricing"><strong>Pricing:</strong> every partnership gets its own offer, agreed upfront.</div>
+</section>
+
+<section id="work">
+  <div class="section-label">04 — Proof</div>
+  <h2>We get people<br>to say yes.</h2>
+  <div class="services">
+    <div class="service">
+      <span class="tag">Partnerships · 20+ countries</span>
+      <h3>Robotex International</h3>
+      <p>Finding partners and sponsors for one of the world's largest robotics festivals: 237 organisations contacted, 41 replies, 10 calls with decision-makers.</p>
+      <blockquote class="case-quote"><p>“We love and recommend Sild!”</p><div class="case-quote-by">Nathan Metsala, CEO, Robotex International</div></blockquote>
+    </div>
+    <div class="service">
+      <span class="tag">2021 · Tartu · with Jolos</span>
+      <h3>Bolt and five Tartu organisations</h3>
+      <p>For Bolt's summer summit, we matched Bolt teams with a children's shelter, a family home, an organic garden, an animal shelter and a pensioners' club, each with work the organisation really needed.</p>
+    </div>
+    <div class="service">
+      <span class="tag">Business development · 8 years</span>
+      <h3>From $1M to $20M</h3>
+      <p>Before Sild, Maria led international business development at Kat Metal Estonia across Brazil, Israel, Japan, Egypt and Turkey, while annual revenue grew from about $1M to $20M.</p>
+    </div>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="section-label">05 — Questions</div>
+  <h2>Straight<br>answers.</h2>
+  <div class="faq">
+    <details>
+      <summary>Who are Impact Partnerships for?</summary>
+      <p>Companies that want to support a cause that fits their brand and people, NGOs looking for a corporate partner, and festivals and events that want to offer sponsors something more meaningful.</p>
+    </details>
+    <details>
+      <summary>How do you find the right partner?</summary>
+      <p>We start from what each side has and needs, research and vet the options, and bring you a short list. You choose; we make the introductions.</p>
+    </details>
+    <details>
+      <summary>Do you handle donations?</summary>
+      <p>No. Money for a cause always goes directly from the company or sponsor to the organisation. Sild never handles charitable donations.</p>
+    </details>
+    <details>
+      <summary>Do you guarantee sponsors or partners?</summary>
+      <p>No one honestly can. We guarantee the work: a researched list you approve, personal outreach to decision-makers, follow-ups and every interested contact passed on to you.</p>
+    </details>
+    <details>
+      <summary>What does it cost?</summary>
+      <p>Every partnership gets its own offer, agreed upfront. We'll walk you through it on a short call.</p>
+    </details>
+  </div>
+</section>
+
+<div class="cta-wrap" id="contact">
+  <div class="cta">
+    <div class="section-label" style="color:var(--navy)">06 — Let's talk</div>
+    <h2>Who should you<br>be working with?</h2>
+    <p>Tell us what you have and what you'd like to support, or what your cause or event needs. We'll tell you honestly whether we can find the right partner.</p>
+    <div class="buttons">
+      <a class="pill-btn" href="mailto:maria@sildpartners.com?subject=Impact%20Partnership">maria@sildpartners.com →</a>
+      <a class="pill-btn" href="tel:+37258262802">+372 5826 2802 →</a>
+      <a class="pill-btn" href="https://www.linkedin.com/in/maria-hõbesalu-2a1014187" target="_blank" rel="noopener noreferrer">LinkedIn →</a>
+    </div>
+  </div>
+</div>
+
+<footer>
+  <div>© 2026 Sild Partners is a trading name of Sild Growth OÜ · Reg. code 14067479<br>Tallinn, Estonia · <a href="mailto:maria@sildpartners.com">maria@sildpartners.com</a></div>
+  <div>Sild Growth OÜ also runs <a href="https://tasaplan.ee/">TASA</a>, a free study planner for families.</div>
+</footer>
+
+<script data-goatcounter="https://sildpartners.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>
