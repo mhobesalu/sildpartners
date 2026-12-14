@@ -409,6 +409,14 @@ footer a { color: inherit; text-decoration: underline; text-underline-offset: 2p
 .belief-card .belief-small { font-size: 17px; color: var(--on-dark); margin: 0; }
 @media (max-width: 900px) { .belief-grid { grid-template-columns: 1fr; gap: 10px; } .belief-card { position: static; order: -1; margin-bottom: 30px; } }
 .belief p.belief-end { font-size: 23px; color: var(--navy); font-weight: 700; margin-top: 30px; }
+.hero-card { display: none; }
+@media (min-width: 1400px) {
+  .hero-content { max-width: calc(100% - 470px); }
+  .hero-card { display: block; position: absolute; z-index: 3; right: var(--gutter-r); top: 190px; width: 390px; background: var(--navy); color: var(--white); border-radius: 26px; padding: 40px 38px; box-shadow: 0 30px 60px rgba(20,32,61,.18); transform: rotate(1.2deg); }
+  .hero-card .hc-label { color: var(--gold); text-transform: uppercase; letter-spacing: 3px; font-size: 12px; font-weight: 700; margin-bottom: 18px; }
+  .hero-card p { font-size: 28px; line-height: 1.22; letter-spacing: -0.02em; font-weight: 700; margin: 0; }
+  .hero-card p span { color: var(--gold); }
+}
 </style>
 </head>
 <body>
@@ -449,6 +457,10 @@ footer a { color: inherit; text-decoration: underline; text-underline-offset: 2p
       <div class="stat"><div class="stat-number">20+</div><div class="stat-label">Riiki</div></div>
     </div>
   </div>
+  <aside class="hero-card" aria-label="Kust see algab">
+    <div class="hc-label">Kust see algab</div>
+    <p>Teil on rohkem võimalusi midagi muuta, kui arvate. <span>Uurime koos, milline see võiks olla.</span></p>
+  </aside>
   <div class="hero-shape" aria-hidden="true"></div>
 </header>
 
