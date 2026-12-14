@@ -401,8 +401,13 @@ footer a { color: inherit; text-decoration: underline; text-underline-offset: 2p
 .ideas { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 12px; list-style: none; max-width: 1050px; }
 .ideas li { background: var(--white); border: 1px solid var(--border); border-radius: 16px; padding: 18px 22px; font-size: 17px; }
 .lead-p { font-size: 19px; color: var(--grey); max-width: 760px; margin-bottom: 16px; }
+.belief-grid { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); gap: 60px; align-items: start; max-width: 1250px; }
 .belief p { font-size: 19px; color: var(--grey); max-width: 760px; margin-bottom: 18px; }
-.belief p.belief-key { font-size: 23px; color: var(--navy); font-weight: 600; line-height: 1.35; }
+.belief-card { position: sticky; top: 110px; background: var(--navy); color: var(--white); border-radius: 24px; padding: 44px 40px; }
+.belief-card .belief-key { font-size: clamp(24px, 2.4vw, 32px); line-height: 1.25; letter-spacing: -0.02em; font-weight: 700; color: var(--white); margin-bottom: 0; }
+.belief-card .belief-key span { color: var(--gold); }
+.belief-card .belief-small { font-size: 17px; color: var(--on-dark); margin: 0; }
+@media (max-width: 900px) { .belief-grid { grid-template-columns: 1fr; gap: 10px; } .belief-card { position: static; } }
 .belief p.belief-end { font-size: 23px; color: var(--navy); font-weight: 700; margin-top: 30px; }
 </style>
 </head>
@@ -450,12 +455,18 @@ footer a { color: inherit; text-decoration: underline; text-underline-offset: 2p
 <section id="approach" class="belief">
   <div class="section-label">Kuidas me inimestega töötame</div>
   <h2>Kõik algab inimestest,<br>mitte müügijutust.</h2>
+  <div class="belief-grid">
+  <div>
   <p>Me ei usu, et iga ettevõte või organisatsioon vajab järjekordset valmislahendust või etteantud teenust. Usume, et kõige paremad asjad saavad alguse vestlusest.</p>
-  <p class="belief-key">Me ei võta inimestega ühendust selleks, et midagi müüa. Võtame ühendust, sest näeme võimalust koos midagi avastada ja head korda saata.</p>
   <p>Tahame inimesi tundma õppida, mõista, mis neile päriselt korda läheb, ja kuulda, mida nad tahaksid muuta. Nii märkame võimalusi, mis muidu võivad jääda avastamata. Viime kokku inimesed, organisatsioonid ja ideed ning aitame headel kavatsustel päriselt teoks saada.</p>
   <p>Mõnikord sünnib vestlusest projekt, mõnikord koostöö, mõnikord sõprus. Ja mõnikord ei sünni sellest midagi ärilist. See on täiesti okei. Iga inimlik suhtlus ei pea lõppema arvega.</p>
   <p>Me ei tule kõigi vastustega. Tuleme uudishimu, kogemuste, kontaktide ja siira sooviga midagi paremaks muuta.</p>
   <p class="belief-end">Sest tähenduslik muutus ei alga teenusest. See algab inimestest.</p>
+  </div>
+  <aside class="belief-card">
+    <p class="belief-key">Me ei võta inimestega ühendust selleks, et midagi müüa. <span>Võtame ühendust, sest näeme võimalust koos midagi avastada ja head korda saata.</span></p>
+  </aside>
+  </div>
 </section>
 
 <section id="services">
