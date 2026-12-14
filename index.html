@@ -401,6 +401,22 @@ footer a { color: inherit; text-decoration: underline; text-underline-offset: 2p
 .ideas { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 12px; list-style: none; max-width: 1050px; }
 .ideas li { background: var(--white); border: 1px solid var(--border); border-radius: 16px; padding: 18px 22px; font-size: 17px; }
 .lead-p { font-size: 19px; color: var(--grey); max-width: 760px; margin-bottom: 16px; }
+.belief-grid { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); gap: 60px; align-items: start; max-width: 1250px; }
+.belief p { font-size: 19px; color: var(--grey); max-width: 760px; margin-bottom: 18px; }
+.belief-card { position: sticky; top: 110px; background: var(--navy); color: var(--white); border-radius: 24px; padding: 44px 40px; }
+.belief-card .belief-key { font-size: clamp(24px, 2.4vw, 32px); line-height: 1.25; letter-spacing: -0.02em; font-weight: 700; color: var(--white); margin-bottom: 0; }
+.belief-card .belief-key span { color: var(--gold); }
+.belief-card .belief-small { font-size: 17px; color: var(--on-dark); margin: 0; }
+@media (max-width: 900px) { .belief-grid { grid-template-columns: 1fr; gap: 10px; } .belief-card { position: static; order: -1; margin-bottom: 30px; } }
+.belief p.belief-end { font-size: 23px; color: var(--navy); font-weight: 700; margin-top: 30px; }
+.hero-card { display: none; }
+@media (min-width: 1400px) {
+  .hero-content { max-width: calc(100% - 470px); }
+  .hero-card { display: block; position: absolute; z-index: 3; right: var(--gutter-r); top: 190px; width: 390px; background: var(--navy); color: var(--white); border-radius: 26px; padding: 40px 38px; box-shadow: 0 30px 60px rgba(20,32,61,.18); transform: rotate(1.2deg); }
+  .hero-card .hc-label { color: var(--gold); text-transform: uppercase; letter-spacing: 3px; font-size: 12px; font-weight: 700; margin-bottom: 18px; }
+  .hero-card p { font-size: 28px; line-height: 1.22; letter-spacing: -0.02em; font-weight: 700; margin: 0; }
+  .hero-card p span { color: var(--gold); }
+}
 </style>
 </head>
 <body>
@@ -439,8 +455,29 @@ footer a { color: inherit; text-decoration: underline; text-underline-offset: 2p
       <div class="stat"><div class="stat-number">20+</div><div class="stat-label">Countries reached</div></div>
     </div>
   </div>
+  <aside class="hero-card" aria-label="Where it starts">
+    <div class="hc-label">Where it starts</div>
+    <p>You have more potential to make a difference than you realise. <span>Let's discover what that could look like.</span></p>
+  </aside>
   <div class="hero-shape" aria-hidden="true"></div>
 </header>
+
+<section id="approach" class="belief">
+  <div class="section-label">How we work with people</div>
+  <h2>We start with people,<br>not a pitch.</h2>
+  <div class="belief-grid">
+  <div>
+  <p>We don't believe every organisation needs another ready-made service or a carefully packaged solution. We believe the best things start with a conversation.</p>
+  <p>We want to get to know people, understand what matters to them and hear what they'd like to change. That's how we discover opportunities that might otherwise go unnoticed. We bring people, organisations and ideas together, and help turn good intentions into something real.</p>
+  <p>Sometimes a conversation leads to a project. Sometimes a partnership. Sometimes a friendship. And sometimes nothing commercial comes of it. That's okay. Not every human interaction needs to end with an invoice.</p>
+  <p>We don't come with all the answers. We come with curiosity, experience, connections and a genuine desire to make things better.</p>
+  <p class="belief-end">Because meaningful impact doesn't start with a service. It starts with people.</p>
+  </div>
+  <aside class="belief-card">
+    <p class="belief-key">We don't approach people because we have something to sell. <span>We approach them because we see something worth exploring together.</span></p>
+  </aside>
+  </div>
+</section>
 
 <section id="services">
   <div class="section-label">01 — What we do</div>
