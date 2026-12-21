@@ -284,9 +284,11 @@ header h1{margin-bottom:24px}
 .svc{display:block;text-decoration:none;background:var(--white);border:1px solid var(--border);border-radius:18px;padding:18px 18px 16px;transition:border-color .15s,transform .15s}
 .svc:hover{border-color:var(--gold);transform:translateY(-2px)}
 .svc b{display:block;font-size:17px;line-height:1.25;margin-bottom:6px}
-.svc span{display:block;font-size:14px;line-height:1.45;color:var(--grey)}
+.svc > span{display:block;font-size:14px;line-height:1.45;color:var(--grey)}
 .svc i{display:block;font-style:normal;font-weight:700;font-size:13px;color:var(--blue);margin-top:10px}
 @media(max-width:700px){.svcs{grid-template-columns:1fr}}
+@media(max-width:700px){header{padding-top:28px;padding-bottom:48px}header h1{font-size:44px;margin-bottom:16px}.hero .curious{font-size:21px;margin-bottom:12px}.hero .lead{font-size:16px}.svc-label{margin:16px 0 8px}.svcs{gap:8px}.svc{padding:12px 14px;border-radius:14px;display:grid;grid-template-columns:1fr auto;column-gap:10px;align-items:center}.svc b{font-size:16px;margin:0}.svc span{grid-column:1;font-size:13px;line-height:1.35}.svc i{grid-row:1/3;grid-column:2;margin:0;font-size:18px}.svc i .t{display:none}.btns{margin-top:20px}}
+
 </style>
 </head>
 <body>
@@ -303,9 +305,9 @@ header h1{margin-bottom:24px}
     <p class="lead muted">We help companies and organisations turn good intentions into meaningful action. From impact days for your team to partnerships and sponsors for events, we bring the right people and opportunities together.</p>
     <p class="label svc-label">Explore what we do</p>
     <div class="svcs">
-      <a class="svc" href="/corporate-impact-days/"><b>Corporate Impact Days</b><span>Meaningful days for your team that make a real difference in the community.</span><i>More →</i></a>
-      <a class="svc" href="/impact-partnerships/"><b>Impact Partnerships</b><span>Connecting companies and organisations around shared goals.</span><i>More →</i></a>
-      <a class="svc" href="/impact-partnerships/#sponsorship"><b>Sponsorship</b><span>Helping selected events find the right business partners.</span><i>More →</i></a>
+      <a class="svc" href="/corporate-impact-days/"><b>Corporate Impact Days</b><span>Meaningful days for your team that make a real difference in the community.</span><i><span class="t">More </span>→</i></a>
+      <a class="svc" href="/impact-partnerships/"><b>Impact Partnerships</b><span>Connecting companies and organisations around shared goals.</span><i><span class="t">More </span>→</i></a>
+      <a class="svc" href="/impact-partnerships/#sponsorship"><b>Sponsorship</b><span>Helping selected events find the right business partners.</span><i><span class="t">More </span>→</i></a>
     </div>
     
     <div class="btns"><a class="btn" href="#contact">Let's have a chat</a><a class="btn ghost" href="#work">See what we've made happen</a></div>

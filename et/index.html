@@ -284,9 +284,11 @@ header h1{margin-bottom:24px}
 .svc{display:block;text-decoration:none;background:var(--white);border:1px solid var(--border);border-radius:18px;padding:18px 18px 16px;transition:border-color .15s,transform .15s}
 .svc:hover{border-color:var(--gold);transform:translateY(-2px)}
 .svc b{display:block;font-size:17px;line-height:1.25;margin-bottom:6px}
-.svc span{display:block;font-size:14px;line-height:1.45;color:var(--grey)}
+.svc > span{display:block;font-size:14px;line-height:1.45;color:var(--grey)}
 .svc i{display:block;font-style:normal;font-weight:700;font-size:13px;color:var(--blue);margin-top:10px}
 @media(max-width:700px){.svcs{grid-template-columns:1fr}}
+@media(max-width:700px){header{padding-top:28px;padding-bottom:48px}header h1{font-size:44px;margin-bottom:16px}.hero .curious{font-size:21px;margin-bottom:12px}.hero .lead{font-size:16px}.svc-label{margin:16px 0 8px}.svcs{gap:8px}.svc{padding:12px 14px;border-radius:14px;display:grid;grid-template-columns:1fr auto;column-gap:10px;align-items:center}.svc b{font-size:16px;margin:0}.svc span{grid-column:1;font-size:13px;line-height:1.35}.svc i{grid-row:1/3;grid-column:2;margin:0;font-size:18px}.svc i .t{display:none}.btns{margin-top:20px}}
+
 </style>
 </head>
 <body>
@@ -300,12 +302,12 @@ header h1{margin-bottom:24px}
   <div class="hero-text">
     <h1>Aitame headel asjadel <span class="hl">teoks saada.</span></h1>
     <p class="curious">Teil on rohkem võimalusi midagi head korda saata, kui arvate. <em>Uurime koos, mida sellest võiks sündida.</em></p>
-    <p class="lead muted">Aitame ettevõtetel ja organisatsioonidel head kavatsused päris tegudeks muuta. Alates tähenduslikest päevadest teie tiimile kuni partnerluste ja sündmuste toetajateni toome kokku õiged inimesed ja võimalused.</p>
+    <p class="lead muted">Aitame ettevõtetel ja organisatsioonidel head kavatsused tegudeks muuta. Korraldame meeskondadele mõjupäevi, loome sisukaid partnerlusi ja aitame sündmustel sponsoreid leida.</p>
     <p class="label svc-label">Mida me teeme</p>
     <div class="svcs">
-      <a class="svc" href="/et/corporate-impact-days/"><b>Corporate Impact Days</b><span>Tähenduslikud päevad teie tiimile, millest on kogukonnale päris kasu.</span><i>Loe lähemalt →</i></a>
-      <a class="svc" href="/et/impact-partnerships/"><b>Impact Partnerships</b><span>Toome ettevõtted ja organisatsioonid kokku ühiste eesmärkide ümber.</span><i>Loe lähemalt →</i></a>
-      <a class="svc" href="/et/impact-partnerships/#sponsorship"><b>Sponsorship</b><span>Aitame valitud sündmustel leida õiged äripartnerid.</span><i>Loe lähemalt →</i></a>
+      <a class="svc" href="/et/corporate-impact-days/"><b>Corporate Impact Days</b><span>Tähenduslikud päevad teie meeskonnale, millest on kogukonnale päris kasu.</span><i><span class="t">Loe lähemalt </span>→</i></a>
+      <a class="svc" href="/et/impact-partnerships/"><b>Impact Partnerships</b><span>Toome ettevõtted ja organisatsioonid kokku ühiste eesmärkide ümber.</span><i><span class="t">Loe lähemalt </span>→</i></a>
+      <a class="svc" href="/et/impact-partnerships/#sponsorship"><b>Sponsorship</b><span>Aitame valitud sündmustel leida õiged äripartnerid.</span><i><span class="t">Loe lähemalt </span>→</i></a>
     </div>
     
     <div class="btns"><a class="btn" href="#contact">Räägime</a><a class="btn ghost" href="#work">Vaadake, mida oleme teoks teinud</a></div>
